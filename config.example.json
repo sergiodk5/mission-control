@@ -1,0 +1,15 @@
+{
+  "slack_user_id": "U00000000",
+  "linear_team_id": "00000000-0000-0000-0000-000000000000",
+  "linear_teams": ["11111111-1111-1111-1111-111111111111"],
+  "timezone": "Europe/Berlin",
+  "ignored_senders": ["automation-bot", "daily update", "reminder", "digest"],
+  "response_reactions": ["approved", "white_check_mark", "heavy_check_mark", "+1", "thumbsup", "done"],
+  "ask_words": ["can", "could", "would", "please", "pls", "plz", "need", "kindly", "kannst", "könntest", "würdest", "bitte", "brauche"],
+  "ignored_meetings": ["Lunch", "Daily standup"],
+  "ignored_repos": ["scratch", "sandbox"],
+  "ignored_channels": ["#random", "C0NOISE123"],
+  "repo_layers": {},
+  "working_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+  "standup_eod_hour": 15
+}

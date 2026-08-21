@@ -1,0 +1,8 @@
+# Runtime data + per-user config live OUTSIDE the repo, under ~/.mission-control.
+# These rules are belt-and-suspenders in case someone points MC_HOME at the repo
+# or drops a personal config beside the code — per-user identity must never be committed.
+config.json
+.mission-control/
+*.log
+.DS_Store
+.superpowers/

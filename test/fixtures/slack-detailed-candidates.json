@@ -1,0 +1,24 @@
+[
+  {
+    "channel_id": "D09SAMPLE1",
+    "message_ts": "1782307774.544619",
+    "ask_text": "can you review the deploy checklist before 5? need your sign-off",
+    "ask_from": "Alice Anderson",
+    "ask_from_id": "UALICE",
+    "link": "https://example.slack.com/archives/D09SAMPLE1/p1782307774544619",
+    "messages": [
+      {"ts": "1782307774.544619", "user_id": "UALICE", "text": "can you review the deploy checklist before 5? need your sign-off"}
+    ]
+  },
+  {
+    "channel_id": "C07SAMPLE9",
+    "message_ts": "1782308001.119000",
+    "ask_text": "@self could you take a look at PR 412 today? it's blocking the release — same thread as the standup note",
+    "ask_from": "Bob Brown",
+    "ask_from_id": "UBOB",
+    "link": "https://example.slack.com/archives/C07SAMPLE9/p1782308001119000",
+    "messages": [
+      {"ts": "1782308001.119000", "user_id": "UBOB", "text": "@self could you take a look at PR 412 today? it's blocking the release — same thread as the standup note"}
+    ]
+  }
+]
