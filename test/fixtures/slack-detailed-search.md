@@ -5,7 +5,7 @@ search result that SKILL.md §A shapes into candidates. Synthetic data only (no 
 The exact bytes vary by host/MCP version — this is a *reference for the extraction rules*, not a
 format to parse rigidly. Its shaped output is `slack-detailed-candidates.json` (validated in tests).
 
-**Why detailed, not concise (issue #29):** on a real host `response_format="concise"` returns a flat
+**Why detailed, not concise:** on a real host `response_format="concise"` returns a flat
 numbered list — `1. DM with … - Name: text 56486512-03-04` — with **no channel_id** and an
 **obfuscated** trailing token (NOT a Slack ts), so candidates cannot be shaped. Only `detailed`
 carries the real `Channel: (ID: …)`, `From: … (ID: …)`, `Message_ts:` and `Permalink:` fields below.

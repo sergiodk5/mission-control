@@ -24,8 +24,8 @@ bash "$S" slack_user_id=UTEST2 >/dev/null
 [ "$(jq -r .linear_team_id "$tmp/config.json")" = "TEAMTEST" ] || { echo "FAIL: untouched id not preserved"; exit 1; }
 [ "$(jq -r .installed_at   "$tmp/config.json")" = "$inst" ]    || { echo "FAIL: installed_at changed on re-run"; exit 1; }
 
-# 2b. a value that parses as a JSON array/object is stored as JSON, not a string (issue #22:
-#     install persists linear_teams as a real list). Plain string values stay strings.
+# 2b. a value that parses as a JSON array/object is stored as JSON, not a string:
+#     install persists linear_teams as a real list. Plain string values stay strings.
 bash "$S" 'linear_teams=["A","B"]' >/dev/null
 [ "$(jq -rc .linear_teams "$tmp/config.json")" = '["A","B"]' ] || { echo "FAIL: linear_teams should persist as a JSON array"; exit 1; }
 [ "$(jq -r '.linear_teams | type' "$tmp/config.json")" = "array" ] || { echo "FAIL: linear_teams should be an array, not a string"; exit 1; }
