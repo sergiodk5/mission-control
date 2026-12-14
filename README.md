@@ -32,7 +32,7 @@ If a required MCP or identifying ID is missing, the dependent feature **fails wi
 **Steps**
 1. Clone into your Claude skills directory:
    ```bash
-   git clone <repo-url> ~/.claude/skills/mission-control
+   git clone https://github.com/sergiodk5/mission-control.git ~/.claude/skills/mission-control
    ```
 2. Run the guided installer in Claude Code:
    ```
@@ -127,3 +127,7 @@ for f in test/test-*.sh; do bash "$f"; done
 
 Deterministic logic lives in `lib/*.sh`; MCP-driven orchestration lives in `SKILL.md` mode
 sections. See **[CONTRIBUTING.md](CONTRIBUTING.md)** for the full guide — the architecture split, the PR norm, the no-real-data rule, and the doc-sync rule (a new mode or config key updates this README in the same PR).
+
+## License
+
+[MIT](LICENSE)

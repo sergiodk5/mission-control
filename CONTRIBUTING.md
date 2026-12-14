@@ -15,11 +15,11 @@ If you can compute it without a network/MCP call, it belongs in `lib/` behind a 
 for f in test/test-*.sh; do bash "$f"; done
 ```
 
-All tests must pass. `main` stays green.
+All tests must pass. `master` stays green.
 
 ## PR-based norm
 
-- Branch off `main`, open a PR — never commit straight to `main`.
+- Branch off `master`, open a PR — never commit straight to `master`.
 - Lowercase, ≤72-char, prefixed commit messages (`feat:`, `fix:`, `docs:`, `test:`…).
 - Keep diffs focused; one logical change per PR where practical.
 
