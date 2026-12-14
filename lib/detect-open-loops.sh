@@ -14,7 +14,7 @@ if [ "$input" = "-" ]; then data="$(cat)"; else data="$(cat "$input")"; fi
 printf '%s' "$data" | jq -c --arg me "$me" --argjson ignored "$ignored" --argjson ignored_channels "$ignored_channels" --argjson ask_words "$ask_words" '
   # An ask is: a message containing "?", OR an ask-word that LEADS a sentence (start of the
   # message or right after .!?). Sentence-initial (not "anywhere") is what stops a mid-sentence
-  # "would"/"can" in banter from false-flagging — the real false-positive in issue #5 item 4.
+  # "would"/"can" in banter from false-flagging.
   # ask_words is config-driven (lib/config.sh default; localize via config.json) → regex alternatives.
   def is_ask($t; $words):
     ($t | test("\\?"))
@@ -25,7 +25,7 @@ printf '%s' "$data" | jq -c --arg me "$me" --argjson ignored "$ignored" --argjso
     ($thread.ask_from_id // "") as $fid
     | ($thread.ask_from // "" | ascii_downcase) as $fname
     | ($ignored | any(. as $e | ($fid == $e) or ($fname | contains($e | ascii_downcase))));
-  # Drop muted Slack channels (issue #26): exact channel_id match OR lowercase channel name substring.
+  # Drop muted Slack channels: exact channel_id match OR lowercase channel name substring.
   def is_ignored_channel($thread):
     ($thread.channel_id // "") as $cid
     | ($thread.channel_name // "" | ascii_downcase) as $cname

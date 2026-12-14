@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Resolve the effective set of Linear team ids for cross-squad cycle priorities (issue #22).
+# Resolve the effective set of Linear team ids for cross-squad cycle priorities.
 #   linear-teams.sh            -> JSON array of team ids (compact), or [] when none configured
 #   linear-teams.sh --require  -> same, but error to stderr + exit 1 when the set is empty
 #                                 (strict model — points to install, like config.sh --require)
 #
-# Resolution (UNION — issue #22): the primary `linear_team_id` first, then every `linear_teams`
+# Resolution (UNION): the primary `linear_team_id` first, then every `linear_teams`
 # entry that isn't already the primary (order-preserving dedupe). `linear_teams` is therefore
 # "extra squads on top of your home team" — the primary can NEVER be dropped, even if a user
 # (or a hand-edited config) leaves it out of the list. A user with only `linear_team_id` set

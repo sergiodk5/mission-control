@@ -5,7 +5,7 @@
 #
 # Identifying values (slack_user_id, linear_team_id, linear_teams) are intentionally NOT
 # defaulted — they are per-user and must come from config.json, written by `/mission-control
-# install`. `linear_teams` (issue #22) is the cross-squad team set resolved by lib/linear-teams.sh.
+# install`. `linear_teams` is the cross-squad team set resolved by lib/linear-teams.sh.
 # Plain lookup yields "" when unset; the strict model (decided 2026-06-24) wires the SKILL
 # guards to `--require`, which hard-fails with an install pointer when a required id is unset.
 set -eu

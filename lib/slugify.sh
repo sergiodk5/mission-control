@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Canonical slug for note ids (todo:<DAY>:<slug>, manual:<DAY>:<slug>) so a hand-typed
-# `done <slug>` resolves to the same id `note` printed (issue #36). One source of truth.
+# `done <slug>` resolves to the same id `note` printed. One source of truth.
 # Rules: lowercase → non-alphanumeric runs become a single "-" → trim leading/trailing "-"
 #        → bound to the first 8 words (joined by "-").
 # Mirrors lib/decision-id.sh's inline slug algorithm byte-for-byte. decision-id.sh is

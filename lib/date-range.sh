@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Compute tz-anchored date-range bounds for the daily report (issue #11).
+# Compute tz-anchored date-range bounds for the daily report.
 # Emits one TAB-separated line:  <DAY>\t<SINCE>\t<UNTIL>
 #   DAY   = YYYY-MM-DD — the report's calendar day (in <tz>)
 #   SINCE = "<DAY> 00:00:00"      — local midnight, wall-clock in <tz>
